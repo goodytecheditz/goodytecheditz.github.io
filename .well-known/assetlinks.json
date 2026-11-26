@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.goodytecheditz.gtdictionary",
+      "sha256_cert_fingerprints": [
+        "87:BB:6F:65:04:7D:C1:FF:DE:ED:FE:E2:89:BA:D1:67:CA:C3:BA:49:DF:E8:8D:BB:05:A3:F5:BA:E5:1C:44:43"
+      ]
+    }
+  }
+]
